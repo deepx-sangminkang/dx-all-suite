@@ -65,12 +65,34 @@ MIT License text (applies to the MIT components above):
 --------------------
   dx-agent-dev-showcase/rapiddoc-pdf2md/
       Derived from RapidAI RapidDoc - Apache License 2.0
+      https://github.com/RapidAI/RapidDoc
       (see dx-agent-dev-showcase/rapiddoc-pdf2md/LICENSE).
-  Showcases that install Ultralytics (pip) use AGPL-3.0 software. Ultralytics is
-  not redistributed here; the AGPL-3.0 applies to whoever uses or distributes
-  it (see dx-agent-dev-showcase/README.md).
+      RapidDoc is itself derived from OpenDataLab MinerU
+      (https://github.com/opendatalab/MinerU); the files taken from it carry
+      "Copyright (c) Opendatalab. All rights reserved." A few files derive
+      from PaddlePaddle (Copyright (c) PaddlePaddle Authors, Apache-2.0).
+
+  dx-agent-dev-showcase/rapiddoc-pdf2md/rapid_doc/resources/fasttext-langdetect/lid.176.ftz
+      fastText language identification model - Copyright (c) Facebook, Inc.
+      Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+      https://fasttext.cc/docs/en/language-identification.html
+      https://creativecommons.org/licenses/by-sa/3.0/
+      Distributed unmodified.
+
+  dx-agent-dev-showcase/ultralytics-*/
+      These showcases install the Ultralytics Python package (pip), which is
+      licensed under AGPL-3.0. The package itself is not redistributed here;
+      the AGPL-3.0 applies to whoever uses or distributes it (see
+      dx-agent-dev-showcase/README.md).
 
 4. Model weights
 ----------------
+  dx-agent-dev-showcase/ultralytics-retrain-eval-deepx-export-*/
+      These directories contain Ultralytics YOLO model files: the pretrained
+      yolo26n weights (yolo26n.pt) and models fine-tuned or converted from
+      them (*.pt, *.onnx, *.dxnn). Ultralytics publishes its YOLO models and
+      weights under AGPL-3.0, with an Enterprise License as the alternative
+      for other uses. https://www.ultralytics.com/license
+
   Models downloaded by scripts in this repository follow the original license
   of each model. See dx-modelzoo/MODEL_LICENSES.md and dx_app MODELS.md.
