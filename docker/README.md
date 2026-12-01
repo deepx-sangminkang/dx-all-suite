@@ -184,10 +184,11 @@ docker run --rm -it \
 
 The same options apply to a locally built variant: replace the image with
 `dx-runtime:ubuntu-24.04` for the default `rt-app-stream` variant, or
-`dx-runtime:ubuntu-24.04-<variant>` for any other. In the
-variants that include them, `dx_app` lives at `/deepx/dx-runtime/dx_app` (prebuilt binaries
-under `bin/`) and `dx_stream` at `/deepx/dx-runtime/dx_stream`. The walkthrough scripts are at
-`/deepx/getting-started/` in every variant.
+`dx-runtime:ubuntu-24.04-<variant>` for any other (see
+[Build locally instead](#build-locally-instead)). In the variants that include them, `dx_app`
+lives at `/deepx/dx-runtime/dx_app` (prebuilt binaries under `bin/`) and `dx_stream` at
+`/deepx/dx-runtime/dx_stream`. The walkthrough scripts are at `/deepx/getting-started/` in
+every variant.
 
 > **Python needs the venv.** `dx_engine` is installed in `/venv-dxnn`, not in the system
 > Python. An interactive shell activates it for you (the image appends
