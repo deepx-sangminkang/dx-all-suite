@@ -9,7 +9,7 @@
     - DX-STREAM: v3.2.1
     - DX-APP: v3.3.1
 - DX-ModelZoo: v1.0.1
-- DX-K8s-Device-Plugin: v0.1.0
+- DX-K8s-Device-Plugin: v0.1.1
 
 ---
 
@@ -18,6 +18,11 @@ Here are the **DX-AllSuite v2.5.1** Release Notes.
 ### What's New?
 
 TBD
+
+> **Important notice: GHCR publishes `dx-runtime` as the `rt` variant only**
+>
+> - **`ghcr.io/deepx-ai/dx-runtime` now contains DX-RT only** (the `rt` variant). `latest` and `v<ver>` point at this image, the same one as `rt` and `v<ver>-rt`. In v2.5.0 they pointed at the `rt-app-stream` image, which also contained DX-APP and DX-STREAM.
+> - **The `rt-app`, `rt-stream` and `rt-app-stream` variants are no longer published**, and their v2.5.0 tags are no longer available. Build them locally with `./docker_build.sh --target=dx-runtime --variant=<variant>` — see [`docker/README.md`](docker/README.md).
 
 ---
 
