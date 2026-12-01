@@ -33,14 +33,16 @@ It also retires **Ubuntu 18.04** and **DX-TRON** — please read the notice belo
 
 | Image | Tags | Platforms |
 |---|---|---|
-| `ghcr.io/deepx-ai/dx-runtime` | `rt`, `rt-app`, `rt-stream`, `rt-app-stream`, `latest` (+ immutable `v<ver>-…`) | `linux/amd64`, `linux/arm64` |
+| `ghcr.io/deepx-ai/dx-runtime` | `latest`, `rt` (+ immutable `v<ver>`, `v<ver>-rt`) | `linux/amd64`, `linux/arm64` |
 | `ghcr.io/deepx-ai/dx-compiler` | `latest` (+ immutable `v<ver>`) | `linux/amd64` |
 | `ghcr.io/deepx-ai/dx-modelzoo` | `latest` (+ immutable `v<mz-ver>`) | `linux/amd64` |
 
 ```bash
-docker pull ghcr.io/deepx-ai/dx-runtime:rt-app-stream
+docker pull ghcr.io/deepx-ai/dx-runtime:rt
 docker pull ghcr.io/deepx-ai/dx-compiler:latest
 ```
+
+> **Update:** `dx-runtime` is published to GHCR as the `rt` variant only (DX-RT alone). The `rt-app`, `rt-stream` and `rt-app-stream` tags first published with this release are no longer available; build those variants locally with `./docker_build.sh --target=dx-runtime --variant=<variant>`. From v2.5.1 on, `latest` and `v<ver>` are the `rt` image.
 
 **Learn more** — see [`docker/README.md`](docker/README.md).
 
